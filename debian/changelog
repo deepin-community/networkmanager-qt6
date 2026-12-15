@@ -1,3 +1,9 @@
+networkmanager-qt6 (6.0.0-0deepin6) unstable; urgency=medium
+
+  * Bump version to 6.0.0-0deepin6
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:33:37 +0800
+
 networkmanager-qt6 (6.0.0-0deepin5) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
